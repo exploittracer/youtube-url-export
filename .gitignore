@@ -1,3 +1,5 @@
 venv/
+output/
+Youtube_Playlist/
 .~lock.youtube_links
 messages.txt
